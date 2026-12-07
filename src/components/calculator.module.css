@@ -1,0 +1,195 @@
+.form {
+  display: grid;
+  gap: 1.5rem;
+  padding: 1.75rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.form fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.form legend {
+  margin-bottom: 1rem;
+  padding: 0;
+  font-size: 1.0625rem;
+  font-weight: 700;
+}
+
+.caseGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem 1.5rem;
+}
+
+.hours {
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.field {
+  display: grid;
+  gap: 0.25rem;
+  align-content: start;
+}
+
+.field label {
+  font-weight: 600;
+}
+
+.hint {
+  margin: 0;
+  color: var(--steel);
+  font-size: 0.875rem;
+}
+
+.field input {
+  width: 100%;
+  max-width: 18rem;
+  margin-top: 0.25rem;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--input-line);
+  border-radius: 4px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-size: 1.0625rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.field input[aria-invalid="true"] {
+  border-color: var(--danger);
+  box-shadow: inset 0 0 0 1px var(--danger);
+}
+
+.field input:focus-visible,
+.form button:focus-visible {
+  outline: 3px solid var(--action);
+  outline-offset: 2px;
+}
+
+.error {
+  margin: 0;
+  color: var(--danger);
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.summary {
+  margin: 0;
+  padding: 0.75rem 1rem;
+  border-left: 4px solid var(--danger);
+  background: var(--danger-bg);
+  color: #8c1d18;
+  font-weight: 600;
+}
+
+.form button {
+  justify-self: start;
+  padding: 0.75rem 1.75rem;
+  border: 0;
+  border-radius: 4px;
+  background: var(--action);
+  color: #ffffff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.form button:hover {
+  background: var(--action-hover);
+}
+
+.result {
+  margin-top: 1.5rem;
+  padding: 1.75rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--action);
+  border-radius: 6px;
+}
+
+.result h2 {
+  margin: 0 0 1.25rem;
+  font-size: 1.25rem;
+}
+
+.rates {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: 0;
+}
+
+.rateGroup {
+  display: grid;
+  gap: 0.25rem;
+  align-content: start;
+  min-width: 0;
+}
+
+.rateGroup dt {
+  color: var(--steel);
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.rateGroup dd {
+  margin: 0;
+}
+
+.rate {
+  font-size: clamp(2.25rem, 6vw, 3rem);
+  font-weight: 700;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+.rateGroup .working {
+  margin-top: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 4px;
+  background: var(--paper);
+  color: var(--steel);
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  font-size: 0.8125rem;
+  overflow-wrap: anywhere;
+}
+
+.note {
+  margin: 1.25rem 0 0;
+  padding: 0.75rem 1rem;
+  border-left: 4px solid;
+}
+
+.info {
+  border-left-color: var(--action);
+  background: var(--info-bg);
+}
+
+.caution {
+  border-left: 6px solid var(--caution);
+  background: var(--caution-bg);
+}
+
+@media (max-width: 40rem) {
+  .form,
+  .result {
+    padding: 1.25rem;
+  }
+
+  .caseGrid,
+  .rates {
+    grid-template-columns: 1fr;
+  }
+
+  .field input {
+    max-width: none;
+  }
+}
