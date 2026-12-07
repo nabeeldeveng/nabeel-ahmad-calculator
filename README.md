@@ -2,6 +2,8 @@
 
 A browser calculator that turns one year of OSHA Form 300A numbers into the two injury rates US employers are asked for most: TRIR (total recordable incident rate) and DART (days away, restricted or transferred rate).
 
+Live version: https://nabeel-ahmad-calculator-atqi.vercel.app/ (deployed on Vercel from this repo; the local setup below needs no accounts).
+
 ## Who it is for and why
 
 - **Safety Managers** at US sites who must give injury rates to clients, bid reviewers and auditors.
@@ -49,6 +51,7 @@ Unit tests cover the rate maths and every input check (`src/lib/*.test.ts`). The
 ## Done by hand
 
 - Created the project with `pnpm create next-app` (TypeScript, ESLint, App Router, `src/` folder, no Tailwind).
+- Deployed to Vercel by importing the GitHub repo (no code or config changes).
 - No app code was changed by hand. All other code was written by Claude Code.
 
 ## Assumptions
